@@ -13,7 +13,7 @@ The most amazing feature for me is the **server routes**. It allows creating an 
 * To add a request parameter, surround your `[parameter]` with brackets.
 * Suffix your file with `.get`, `.post`...  to match request's HTTP Method. Pretty intuitive.
 
-I cannot explain all the features of automatic routing, so have a look at [Nuxt3's documentation](https://v3.nuxtjs.org/guide/features/server-routes/#usage-examples).
+I cannot explain all the features of automatic routing in this log, so have a look at [Nuxt3's documentation](https://v3.nuxtjs.org/guide/features/server-routes/#usage-examples).
 
 ## Basic example
 
