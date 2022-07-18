@@ -23,7 +23,7 @@ I cannot explain all the features of automatic routing in this log, so have a lo
 ```ts
 /**
  * This route just shows hello
- * @file articleContent/index.ts
+ * @file /server/api/articleContent/index.ts
  */
 export default defineHandler((event: IncomingMessage) => {
     return "Hello world!";
