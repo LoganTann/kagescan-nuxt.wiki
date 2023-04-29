@@ -52,13 +52,6 @@ The `player` property reference the player to use (actually, only "video" is sup
 
 The *novel* section of kagescan stores series composed of books, all books having multiple text chapters.
 
-Files must be placed using the following structure : 
-
-* `/content/novel`
-  *  : stores data about the novel serie
-  * `/content/novel/[serie-id]/[volume-id]/index.md` : 
-  * `/content/novel/[serie-id]/[volume-id]/[chapterNumber].[chapter-id].md` : stores the chapter's text and metadata.
-
 To register a serie, create the following file at `/content/novel/[serie-id]/index.md` : 
 
 ```md
@@ -93,6 +86,9 @@ Finally, add chapters to the book by saving the following markdown file : `/cont
 kgs_layout: "novel_chapter"
 title: "Chapter title"
 ---
+
+Chapter content.
+
 ``` 
 
 
