@@ -24,7 +24,6 @@
         </main>
     </template>
     <script setup lang="ts">
-        import { ParsedContent } from "@nuxt/content/dist/runtime/types";
         const { data, error } = await useFetch("/api/test");
     </script>
     ```
